@@ -1,0 +1,7 @@
+﻿TRACE EXPORT STATUS
+
+No genuine raw coding-agent session export was available in the repository or the checked local session-export locations.
+
+The supplied log.txt contains a summary of the recorded project work. It is not a raw session trace and is not represented as one.
+
+No synthetic or fabricated agent events have been added.
