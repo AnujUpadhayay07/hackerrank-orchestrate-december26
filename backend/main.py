@@ -1,4 +1,5 @@
 ﻿import csv
+import os
 import sqlite3
 import json
 import subprocess
@@ -24,6 +25,11 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:5174",
         "http://127.0.0.1:5174",
+        *[
+            origin.strip()
+            for origin in os.getenv("CORS_ORIGINS", "").split(",")
+            if origin.strip()
+        ],
     ],
     allow_credentials=True,
     allow_methods=["*"],
