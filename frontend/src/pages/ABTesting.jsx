@@ -4,6 +4,8 @@ import {
   ChevronDown, ChevronUp, Activity, CheckCircle2, Clock3
 } from "lucide-react";
 
+const API = import.meta.env.VITE_API_URL || "http://127.0.0.1:8001";
+
 const money = (value) => new Intl.NumberFormat("en-US", {
   style: "currency", currency: "USD", maximumFractionDigits: 2
 }).format(Number(value) || 0);
@@ -41,7 +43,7 @@ export default function ABTesting() {
     setError("");
 
     try {
-      const response = await fetch("http://127.0.0.1:8001/api/experiments");
+      const response = await fetch(`${API}/api/experiments`);
       if (!response.ok) throw new Error("Experiment data could not be loaded.");
 
       const data = await response.json();
