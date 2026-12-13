@@ -34,6 +34,39 @@ HackerRank Orchestrate analyzes marketing requests and supports budget allocatio
 | Decision Engine | Python |
 | Database | SQLite |
 
+## Screenshots
+
+Screenshots captured automatically from the deployed application.
+
+### Landing Page
+
+![HackerRank Orchestrate landing page](screenshots/home.png)
+
+### Workspace
+
+<p align="center">
+  <img src="screenshots/overview.png" alt="Overview dashboard" width="49%" />
+  <img src="screenshots/run-agent.png" alt="Run Agent" width="49%" />
+</p>
+
+### Campaign Intelligence
+
+<p align="center">
+  <img src="screenshots/campaign-analysis.png" alt="Campaign Analysis" width="49%" />
+  <img src="screenshots/budget-allocation.png" alt="Budget Allocation" width="49%" />
+  <img src="screenshots/ab-testing.png" alt="A/B Testing" width="49%" />
+  <img src="screenshots/creative-analysis.png" alt="Creative Analysis" width="49%" />
+</p>
+
+### Evidence, Evaluation & History
+
+<p align="center">
+  <img src="screenshots/evidence-viewer.png" alt="Evidence Viewer" width="49%" />
+  <img src="screenshots/evaluation.png" alt="Evaluation" width="49%" />
+  <img src="screenshots/run-history.png" alt="Run History" width="49%" />
+  <img src="screenshots/settings.png" alt="Settings" width="49%" />
+</p>
+
 ## How It Works
 
 1. Load campaign requests from the dataset.
