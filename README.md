@@ -8,8 +8,6 @@
 
 **An interactive platform for campaign intelligence, evidence analysis, and budget allocation decisions.**
 
-[Platform Screenshots](docs/SCREENSHOTS.md) · [GitHub Repository](https://github.com/AnujUpadhayay07/hackerrank-orchestrate-december26)
-
 ---
 
 ## About the Project
@@ -35,10 +33,6 @@ HackerRank Orchestrate analyzes marketing requests and supports budget allocatio
 | Backend | Python, FastAPI |
 | Decision Engine | Python |
 | Database | SQLite |
-
-## Platform Screenshots
-
-Explore all 11 application pages in the [Complete Screenshot Gallery](docs/SCREENSHOTS.md).
 
 ## How It Works
 
