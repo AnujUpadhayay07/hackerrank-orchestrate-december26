@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Activity, Database, FileText, RefreshCw, RotateCcw, Server, CheckCircle2, AlertCircle } from "lucide-react";
 
-const API = "http://127.0.0.1:8001";
+const API = import.meta.env.VITE_API_URL || "http://127.0.0.1:8001";
 
 function readPreference(key, fallback) {
   try {
