@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Activity, AlertCircle, CheckCircle2, ClipboardCheck, RefreshCw, Search, XCircle } from "lucide-react";
 
-const API = "http://127.0.0.1:8001";
+const API = import.meta.env.VITE_API_URL || "http://127.0.0.1:8001";
 
 function Metric({ label, value, note, tone }) {
   return (
