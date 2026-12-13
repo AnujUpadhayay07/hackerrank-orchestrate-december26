@@ -1,89 +1,66 @@
-# HackerRank Orchestrate — Campaign Intelligence Platform
+﻿# HackerRank Orchestrate 🚀
 
-A campaign optimization project built for the HackerRank Orchestrate challenge, "Are the Campaigns Working?"
+*AI-Powered Campaign Intelligence & Budget Allocation Platform*
 
-## Project components
+![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-Frontend-646CFF?style=for-the-badge&logo=vite&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-- `code/`: campaign processing engine and evaluation scripts.
-- `backend/`: FastAPI service for agent runs, history, evaluation, experiments, creatives, and evidence.
-- `frontend/`: React 19 and Vite dashboard.
-- `dataset/`: campaign requests, briefs, media assets, and supporting SQLite databases.
-- `output.csv`: generated campaign output.
-- `code.zip` and `chat_transcript.zip`: challenge submission archives.
+**An interactive platform for campaign intelligence, evidence analysis, and budget allocation decisions.**
 
-## Technology
+[Platform Screenshots](docs/SCREENSHOTS.md) · [GitHub Repository](https://github.com/AnujUpadhayay07/hackerrank-orchestrate-december26)
 
-**Backend:** Python, FastAPI, Uvicorn, SQLite  
-**Frontend:** React, Vite, React Router, Recharts, PapaParse, Lucide React.
+---
 
-## Run locally
+## About the Project
 
-Requirements: Python 3.10+, Node.js 20+, npm.
+HackerRank Orchestrate analyzes marketing requests and supports budget allocation decisions using campaign data and historical evidence. It combines a Python decision engine, FastAPI backend, and React dashboard.
 
-### Backend
+## Key Features
 
-From the repository root:
+- **Campaign Analysis** — Analyze campaign requests and performance data.
+- **Run Agent** — Execute the campaign intelligence workflow.
+- **Budget Allocation** — Evaluate budget decisions using evidence and constraints.
+- **A/B Testing** — Explore experiment results and comparisons.
+- **Creative Analysis** — Review creative recommendations and insights.
+- **Evidence Viewer** — Inspect supporting evidence.
+- **Evaluation** — Review allocation checks and results.
+- **Run History** — Access previous agent runs.
 
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-uvicorn backend.main:app --reload --host 127.0.0.1 --port 8001
-```
+## Technology Stack
 
-API health: `http://127.0.0.1:8001/health`  
-API docs: `http://127.0.0.1:8001/docs`
-
-### Frontend
-
-In a second terminal:
-
-```powershell
-cd frontend
-npm install
-npm run dev -- --host 127.0.0.1 --port 5174
-```
-
-Open `http://localhost:5174`.
-
-Build the frontend with `npm run build` from `frontend/`.
-
-### Run engine and evaluation
-
-From the repository root:
-
-```powershell
-python code/main.py
-python code/evaluation/main.py
-```
-
-The campaign engine writes generated results to the root `output.csv`. Keep the supplied `dataset/` directory structure intact.
-
-## API endpoints
-
-- `GET /health`
-- `POST /api/agent/run`
-- `GET /api/agent/status/{run_id}`
-- `GET /api/agent/results/{run_id}`
-- `GET /api/agent/history`
-- `GET /api/evaluation`
-- `POST /api/evaluation/run`
-- `GET /api/settings/info`
-- `GET /api/experiments`
-- `GET /api/creatives`
-- `GET /api/evidence`
-
-## Notes
-
-The frontend and backend run as separate local services. The backend uses local SQLite data. The frontend also reads CSV assets from `frontend/public/data/`. Evaluation details are documented in `code/evaluation/evaluation.md` and `code/evaluation/usage_report.md`. See `SUBMISSION.md` for challenge submission notes.
-
-## Author
-
-Anuj Upadhayay  
-GitHub: https://github.com/AnujUpadhayay07  
-Repository: https://github.com/AnujUpadhayay07/hackerrank-orchestrate-december26
-
+| Layer | Technologies |
+|---|---|
+| Frontend | React 19, Vite, JavaScript |
+| Backend | Python, FastAPI |
+| Decision Engine | Python |
+| Database | SQLite |
 
 ## Platform Screenshots
 
-Explore the [complete platform screenshot gallery](docs/SCREENSHOTS.md), covering the landing page and all workspace sections.
+Explore all 11 application pages in the [Complete Screenshot Gallery](docs/SCREENSHOTS.md).
+
+## How It Works
+
+1. Load campaign requests from the dataset.
+2. Retrieve relevant campaign and historical evidence.
+3. Evaluate allocation rules, budget constraints, and performance.
+4. Generate supported decisions or flag cases for review.
+5. Present results through the dashboard and CSV export.
+
+## Run Locally
+
+**Backend**
+```bash
+cd backend
+python -m uvicorn main:app --reload
+```
+
+**Frontend**
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+---
+
+*Built with a focus on evidence-based decisions, transparent evaluation, and responsible campaign budget allocation.*
