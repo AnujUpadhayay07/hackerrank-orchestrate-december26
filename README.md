@@ -4,6 +4,8 @@
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-Frontend-646CFF?style=for-the-badge&logo=vite&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
+[![Live Link](https://img.shields.io/badge/Live-Link-2ea44f?style=for-the-badge&logo=vercel&logoColor=white)](https://hackerrank-orchestrate-december26-v.vercel.app/)
+
 **An interactive platform for campaign intelligence, evidence analysis, and budget allocation decisions.**
 
 [Platform Screenshots](docs/SCREENSHOTS.md) · [GitHub Repository](https://github.com/AnujUpadhayay07/hackerrank-orchestrate-december26)
