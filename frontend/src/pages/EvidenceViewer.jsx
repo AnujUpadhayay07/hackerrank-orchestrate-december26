@@ -1,10 +1,10 @@
-﻿import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import {
   Search, RefreshCw, FileSearch, ChevronDown, ChevronUp,
   Database, CheckCircle2, AlertCircle, Filter
 } from "lucide-react";
 
-const API = import.meta.env.VITE_API_URL || "http://127.0.0.1:8001";
+import { apiUrl } from "../lib/api";
 
 const number = (v) => new Intl.NumberFormat("en-IN").format(Number(v) || 0);
 
@@ -53,7 +53,7 @@ export default function EvidenceViewer() {
       });
 
       const response = await fetch(
-        `${API}/api/evidence?${params}`
+        apiUrl(`/api/evidence?${params}`)
       );
       if (!response.ok) throw new Error("Evidence records could not be loaded.");
 

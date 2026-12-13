@@ -1,10 +1,10 @@
-﻿import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import {
   Search, RefreshCw, FlaskConical, Layers3,
   ChevronDown, ChevronUp, Activity, CheckCircle2, Clock3
 } from "lucide-react";
 
-const API = import.meta.env.VITE_API_URL || "http://127.0.0.1:8001";
+import { apiUrl } from "../lib/api";
 
 const money = (value) => new Intl.NumberFormat("en-US", {
   style: "currency", currency: "USD", maximumFractionDigits: 2
@@ -43,7 +43,7 @@ export default function ABTesting() {
     setError("");
 
     try {
-      const response = await fetch(`${API}/api/experiments`);
+      const response = await fetch(apiUrl("/api/experiments"));
       if (!response.ok) throw new Error("Experiment data could not be loaded.");
 
       const data = await response.json();

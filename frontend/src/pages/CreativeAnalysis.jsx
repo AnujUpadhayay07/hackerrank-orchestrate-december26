@@ -1,11 +1,11 @@
-﻿import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import {
   Search, RefreshCw, Palette, Image, Video,
   ChevronDown, ChevronUp, Eye, MousePointerClick,
   DollarSign, Lightbulb
 } from "lucide-react";
 
-const API = import.meta.env.VITE_API_URL || "http://127.0.0.1:8001";
+import { apiUrl } from "../lib/api";
 
 const money = (v) => new Intl.NumberFormat("en-US", {
   style: "currency", currency: "USD", maximumFractionDigits: 2
@@ -39,7 +39,7 @@ export default function CreativeAnalysis() {
     setLoading(true);
     setError("");
     try {
-      const response = await fetch(`${API}/api/creatives`);
+      const response = await fetch(apiUrl("/api/creatives"));
       if (!response.ok) throw new Error("Creative data could not be loaded.");
       const data = await response.json();
       setAds(Array.isArray(data.ads) ? data.ads : []);

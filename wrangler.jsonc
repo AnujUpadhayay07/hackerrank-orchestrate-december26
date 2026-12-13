@@ -1,0 +1,13 @@
+﻿{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "hackerrank-orchestrate-api",
+  "main": "cloudflare/worker.js",
+  "compatibility_date": "2026-12-13",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "orchestrate-db",
+      "database_id": "a901116b-2cbd-43f0-97d8-d6750e7d80f9"
+    }
+  ]
+}
