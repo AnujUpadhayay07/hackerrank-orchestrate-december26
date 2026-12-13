@@ -1,7 +1,7 @@
 ﻿import { useEffect, useState } from "react";
 import { Activity, AlertCircle, CheckCircle2, ChevronLeft, ChevronRight, Clock3, Database, Play, RefreshCw, Terminal, XCircle } from "lucide-react";
 
-const API = "http://127.0.0.1:8001";
+const API = import.meta.env.VITE_API_URL || "http://127.0.0.1:8001";
 const PAGE_SIZE = 10;
 
 function asArray(value) {
