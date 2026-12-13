@@ -5,6 +5,8 @@ import {
   DollarSign, Lightbulb
 } from "lucide-react";
 
+const API = import.meta.env.VITE_API_URL || "http://127.0.0.1:8001";
+
 const money = (v) => new Intl.NumberFormat("en-US", {
   style: "currency", currency: "USD", maximumFractionDigits: 2
 }).format(Number(v) || 0);
@@ -37,7 +39,7 @@ export default function CreativeAnalysis() {
     setLoading(true);
     setError("");
     try {
-      const response = await fetch("http://127.0.0.1:8001/api/creatives");
+      const response = await fetch(`${API}/api/creatives`);
       if (!response.ok) throw new Error("Creative data could not be loaded.");
       const data = await response.json();
       setAds(Array.isArray(data.ads) ? data.ads : []);
