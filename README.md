@@ -82,3 +82,8 @@ The frontend and backend run as separate local services. The backend uses local 
 Anuj Upadhayay  
 GitHub: https://github.com/AnujUpadhayay07  
 Repository: https://github.com/AnujUpadhayay07/hackerrank-orchestrate-december26
+
+
+## Platform Screenshots
+
+Explore the [complete platform screenshot gallery](docs/SCREENSHOTS.md), covering the landing page and all workspace sections.
