@@ -4,6 +4,8 @@ import {
   Database, CheckCircle2, AlertCircle, Filter
 } from "lucide-react";
 
+const API = import.meta.env.VITE_API_URL || "http://127.0.0.1:8001";
+
 const number = (v) => new Intl.NumberFormat("en-IN").format(Number(v) || 0);
 
 const sourceTypes = [
@@ -51,7 +53,7 @@ export default function EvidenceViewer() {
       });
 
       const response = await fetch(
-        `http://127.0.0.1:8001/api/evidence?${params}`
+        `${API}/api/evidence?${params}`
       );
       if (!response.ok) throw new Error("Evidence records could not be loaded.");
 
