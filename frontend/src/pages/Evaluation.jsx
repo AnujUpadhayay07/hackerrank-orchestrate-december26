@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Activity, AlertCircle, CheckCircle2, ClipboardCheck, RefreshCw, Search, XCircle } from "lucide-react";
-
-const API = import.meta.env.VITE_API_URL || "http://127.0.0.1:8001";
+import { apiUrl } from "../lib/api";
 
 function Metric({ label, value, note, tone }) {
   return (
@@ -25,7 +24,7 @@ export default function Evaluation() {
     setLoading(true);
     setError("");
     try {
-      const response = await fetch(`${API}/api/evaluation`);
+      const response = await fetch(apiUrl("/api/evaluation"));
       const result = await response.json();
       if (!response.ok) throw new Error(result.detail || "Could not load evaluation.");
       setData(result);
@@ -40,7 +39,7 @@ export default function Evaluation() {
     setRunning(true);
     setError("");
     try {
-      const response = await fetch(`${API}/api/evaluation/run`, { method: "POST" });
+      const response = await fetch(apiUrl("/api/evaluation/run"), { method: "POST" });
       const result = await response.json();
       if (!response.ok) throw new Error(result.detail || "Evaluation failed.");
       setData(result);
